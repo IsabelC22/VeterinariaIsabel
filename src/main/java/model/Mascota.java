@@ -13,7 +13,7 @@ public class Mascota {
     private byte edad;
     private String color;
     private double peso;
-    private Veterinaria ownedByVeterinaria;
+    private Mascota ownedByVeterinaria;
     private ArrayList<String> listaEnfermedades;
     private ArrayList<Mascota> listaMascotas;
 
